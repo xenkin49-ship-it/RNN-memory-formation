@@ -1,0 +1,60 @@
+# Measurement and classification rules.
+# Written BEFORE the main experiment. Any later change must be logged in CHANGES.md.
+
+seeds_main: {first: 1000, count: 20}
+
+primary:                  # mean ||h(t+1) - h(t)||, noise off, both cues
+  test_delay: 20
+  first_step: 10
+  last_step: 12
+
+secondary:                # accuracy on delays nobody trained on
+  first_delay: 21
+  last_delay: 60
+  trials_per_delay: 200   # half per cue, noise on (as in training)
+
+fixed_points:             # minimise ||F(h) - h||^2 (Sussillo & Barak 2013)
+  n_visited_starts: 200   # states visited during noisy delays
+  n_random_starts: 200    # uniform in [-1, 1]^N; the same 200 after 100 free steps are added too
+  max_iter: 300
+  fixed_tol: 1.0e-10      # ||F(h)-h|| below this: true fixed point
+  slow_tol: 0.05          # local minimum with speed between fixed_tol and this: slow point
+  grad_tol: 1.0e-7        # gradient norm that counts as "at a local minimum"
+  duplicate_tol: 1.0e-3   # points closer than this are the same point
+  eig_tol: 1.0e-6         # | |lambda| - 1 | below this: marginal, not classified
+
+basins:                   # only for networks whose two cues rest in two stable points
+  radii: [0.1, 0.25, 0.5, 0.75, 1.0, 1.5, 2.0]  # fraction of the distance between the memories
+  n_directions: 200
+  steps: 500
+  arrive_tol: 1.0e-2
+
+long_run:                 # rules are applied in this order; the first match wins
+  steps: 2000
+  transient: 1000
+  fixed_speed_tol: 1.0e-6     # 1. fixed point: speed below this over the last 100 steps and Lyapunov < 0
+  max_period: 500             # 2. periodic: h(t+p) = h(t) within period_tol for some p <= max_period,
+  period_tol: 1.0e-4          #    and Lyapunov <= lyapunov_zero
+  lyapunov_steps: 5000
+  lyapunov_zero: 0.002        # 3. quasi-periodic: |Lyapunov| <= this, and the orbit comes back close
+  recurrence_fraction: 0.05   #    to its start (within this fraction of its diameter)
+  lyapunov_positive: 0.005    # 4. irregular: Lyapunov above this
+                              # 5. anything else: unclear
+                              # If the two cues get different classes, the network is "unclear".
+
+geometry:
+  first_step: 1
+  last_step: 20
+
+emergence:
+  n_networks: 5               # the first 5 main seeds of each group
+  # checkpoints: every update to 50, every 10 to 200, every 25 to 500, every 100 after that, plus the last one
+  n_visited_starts: 64
+  n_random_starts: 64
+  track_distance: 1.0         # the followed fixed point may move at most this far between checkpoints
+  birth_eig_tol: 0.1          # a new pair of points supports a bifurcation if a real eigenvalue is this close to +1
+
+statistics:
+  bootstrap_samples: 10000
+  bootstrap_seed: 12345
+  alpha: 0.05

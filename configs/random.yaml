@@ -1,0 +1,28 @@
+# Random delay: every trial draws its waiting time uniformly from 5 to 20 steps.
+# Only group, group_id, delays and criterion_delays differ between the three
+# group files. A test (tests/test_task.py) checks this.
+group: random
+group_id: 0              # mixed into the random seed, so groups are independent samples
+
+task:
+  quiet_steps: 2          # silence before the cue
+  cue_steps: 2            # cue of +1 or -1
+  response_steps: 3       # response window; its first step is the go step
+  delays: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  criterion_delays: [5, 10, 15, 20]
+
+model:
+  n_units: 64
+  noise_sd: 0.05          # recurrent noise, added inside the tanh
+  g: 1.0                  # recurrent weights ~ N(0, g^2 / n_units)
+
+training:
+  learning_rate: 1.0e-3
+  batch_size: 64
+  grad_clip: 1.0
+  max_updates: 6000       # the criterion must be reached within this many updates
+  response_weight: 5.0    # loss weight of the response window
+  criterion: 0.99         # accuracy needed on EVERY criterion delay
+  extra_updates: 500      # exactly this many more updates after the criterion
+  check_every: 25         # how often accuracy is checked
+  check_trials: 256       # trials per delay at each check

@@ -1,0 +1,13 @@
+# Robustness sweep. Everything not listed here comes from the group files.
+learning_rates: [3.0e-4, 1.0e-3, 3.0e-3]
+g_values: [0.5, 1.0]
+seeds: {first: 2000, count: 6}   # separate from the main run (1000-1019) and the pilot (0-3, 100-105)
+# Rule set before the run. The effect "holds" in a cell if Cliff's delta
+# (fixed group minus random group, primary measure) is at least this large
+# against BOTH fixed groups. Otherwise the cell is reported as "weaker".
+hold_delta: 0.8
+
+# Training-length check, added before the main run (see CHANGES.md): networks pass the
+# 99% criterion very early, so we also ask what happens with much longer training.
+# Default learning rate and g, same seeds as above.
+long_training_extra_updates: 5500

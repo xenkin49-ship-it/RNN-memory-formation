@@ -1,0 +1,820 @@
+{
+  "groups": {
+    "random": {
+      "n_trained": 20,
+      "n_learned": 20,
+      "classes": {
+        "fixed point": 20,
+        "periodic": 0,
+        "quasi-periodic": 0,
+        "irregular": 0,
+        "unclear": 0
+      },
+      "n_two_stable_memories": 20,
+      "n_with_slow_points": 2,
+      "n_with_saddle": 20,
+      "n_with_stable": 20,
+      "primary_speed": {
+        "n": 20,
+        "median": 0.015976175313032775,
+        "q1": 0.010859266975427242,
+        "q3": 0.0207404758251987,
+        "min": 0.006133763723278334,
+        "max": 0.046483577137415404
+      },
+      "relative_speed": {
+        "n": 20,
+        "median": 0.0026554773890072204,
+        "q1": 0.0018313940903817627,
+        "q3": 0.0036073071199104008,
+        "min": 0.0010227431072679061,
+        "max": 0.008636822891797433
+      },
+      "unseen_accuracy": {
+        "n": 20,
+        "median": 1.0,
+        "q1": 1.0,
+        "q3": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "criterion_update": {
+        "n": 20,
+        "median": 25.0,
+        "q1": 25.0,
+        "q3": 25.0,
+        "min": 25,
+        "max": 25
+      },
+      "total_updates": {
+        "n": 20,
+        "median": 525.0,
+        "q1": 525.0,
+        "q3": 525.0,
+        "min": 525,
+        "max": 525
+      },
+      "final_accuracy": {
+        "n": 20,
+        "median": 1.0,
+        "q1": 1.0,
+        "q3": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "lyapunov": {
+        "n": 20,
+        "median": -0.4297256045148261,
+        "q1": -0.44878756171067896,
+        "q3": -0.38144330519964953,
+        "min": -0.6815180779706222,
+        "max": -0.11074385754956367
+      },
+      "participation_ratio": {
+        "n": 20,
+        "median": 1.0708265743191694,
+        "q1": 1.0608961164187865,
+        "q3": 1.083768287578618,
+        "min": 1.0387590401415654,
+        "max": 1.2510396083991702
+      },
+      "participation_ratio_within_cue": {
+        "n": 20,
+        "median": 1.5156985611675076,
+        "q1": 1.4035266819812644,
+        "q3": 1.5951759782507007,
+        "min": 1.3507552898160524,
+        "max": 1.8540339696834753
+      },
+      "n_fixed": {
+        "n": 20,
+        "median": 3.0,
+        "q1": 3.0,
+        "q3": 3.0,
+        "min": 3,
+        "max": 5
+      },
+      "flip_fraction": {
+        "n": 20,
+        "median": 0.5025,
+        "q1": 0.5025,
+        "q3": 0.5025000000000001,
+        "min": 0.5025,
+        "max": 0.5025000000000001
+      },
+      "untrained_speed": {
+        "n": 20,
+        "median": 1.4863510406262697,
+        "q1": 1.229373266766679,
+        "q3": 1.7012907519221352,
+        "min": 0.8146587576557002,
+        "max": 2.270684292706941
+      },
+      "untrained_classes": {
+        "fixed point": 3,
+        "periodic": 5,
+        "quasi-periodic": 11,
+        "irregular": 0,
+        "unclear": 1
+      },
+      "rest_time_constant": {
+        "n": 40,
+        "median": 2.2510834132178292,
+        "q1": 1.989146474482117,
+        "q3": 2.5527376103187405,
+        "min": 1.4368123766727818,
+        "max": 9.029846188555702
+      },
+      "rest_max_abs_eig": {
+        "n": 40,
+        "median": 0.6413102842960592,
+        "q1": 0.6048776317586162,
+        "q3": 0.6758793594961129,
+        "min": 0.49858305378734563,
+        "max": 0.8951680100936653
+      },
+      "trained_over_untrained": {
+        "n": 20,
+        "median": 0.012134981742581095,
+        "q1": 0.007059804807972567,
+        "q3": 0.017806293319067714,
+        "min": 0.0036936960258364487,
+        "max": 0.025821950243368363
+      },
+      "saddles": {
+        "n": 26,
+        "n_leading_real": 26,
+        "n_leading_complex": 0,
+        "n_one_unstable_direction": 19,
+        "n_unstable": {
+          "n": 26,
+          "median": 1.0,
+          "q1": 1.0,
+          "q3": 1.75,
+          "min": 1,
+          "max": 5
+        },
+        "rotation_period": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null,
+          "min": null,
+          "max": null
+        }
+      },
+      "basins": {
+        "0.1": {
+          "returned": 1.0,
+          "other_memory": 0.0,
+          "elsewhere": 0.0
+        },
+        "0.25": {
+          "returned": 1.0,
+          "other_memory": 0.0,
+          "elsewhere": 0.0
+        },
+        "0.5": {
+          "returned": 1.0,
+          "other_memory": 0.0,
+          "elsewhere": 0.0
+        },
+        "0.75": {
+          "returned": 0.999625,
+          "other_memory": 0.000375,
+          "elsewhere": 0.0
+        },
+        "1.0": {
+          "returned": 0.9952500000000001,
+          "other_memory": 0.00475,
+          "elsewhere": 0.0
+        },
+        "1.5": {
+          "returned": 0.9636249999999998,
+          "other_memory": 0.036375000000000005,
+          "elsewhere": 0.0
+        },
+        "2.0": {
+          "returned": 0.9142499999999998,
+          "other_memory": 0.08575,
+          "elsewhere": 0.0
+        }
+      },
+      "emergence": {
+        "n_networks": 5,
+        "n_reaching_two_stable": 5,
+        "first_update_two_stable": {
+          "n": 5,
+          "median": 8.0,
+          "q1": 5.0,
+          "q3": 8.0,
+          "min": 0,
+          "max": 10
+        },
+        "n_events_supported": 21,
+        "n_events_not_supported": 0
+      }
+    },
+    "fixed20": {
+      "n_trained": 20,
+      "n_learned": 20,
+      "classes": {
+        "fixed point": 1,
+        "periodic": 0,
+        "quasi-periodic": 17,
+        "irregular": 0,
+        "unclear": 2
+      },
+      "n_two_stable_memories": 1,
+      "n_with_slow_points": 2,
+      "n_with_saddle": 20,
+      "n_with_stable": 1,
+      "primary_speed": {
+        "n": 20,
+        "median": 3.7238068287284136,
+        "q1": 3.154698697348383,
+        "q3": 3.9429397696302377,
+        "min": 0.6643362159837863,
+        "max": 6.8255843737853965
+      },
+      "relative_speed": {
+        "n": 20,
+        "median": 0.747101755088432,
+        "q1": 0.6265728059118677,
+        "q3": 0.8199309858694532,
+        "min": 0.12230172363342469,
+        "max": 1.4422931539588615
+      },
+      "unseen_accuracy": {
+        "n": 20,
+        "median": 0.5105000007897615,
+        "q1": 0.47253125049755906,
+        "q3": 0.5779062503715977,
+        "min": 0.3900000005494803,
+        "max": 1.0
+      },
+      "criterion_update": {
+        "n": 20,
+        "median": 25.0,
+        "q1": 25.0,
+        "q3": 25.0,
+        "min": 25,
+        "max": 25
+      },
+      "total_updates": {
+        "n": 20,
+        "median": 525.0,
+        "q1": 525.0,
+        "q3": 525.0,
+        "min": 525,
+        "max": 525
+      },
+      "final_accuracy": {
+        "n": 20,
+        "median": 1.0,
+        "q1": 1.0,
+        "q3": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "lyapunov": {
+        "n": 20,
+        "median": 2.670553163414714e-05,
+        "q1": -3.0512801857335715e-06,
+        "q3": 6.811178393094602e-05,
+        "min": -0.2706312317825136,
+        "max": 0.005381835871659564
+      },
+      "participation_ratio": {
+        "n": 20,
+        "median": 4.824761173449897,
+        "q1": 4.240569531027311,
+        "q3": 5.270968527204286,
+        "min": 2.3827149484373846,
+        "max": 9.317156071327643
+      },
+      "participation_ratio_within_cue": {
+        "n": 20,
+        "median": 4.62540982453597,
+        "q1": 4.07459997481978,
+        "q3": 5.382689160061285,
+        "min": 2.434602289834648,
+        "max": 9.177380160237204
+      },
+      "n_fixed": {
+        "n": 20,
+        "median": 1.0,
+        "q1": 1.0,
+        "q3": 1.5,
+        "min": 1,
+        "max": 3
+      },
+      "flip_fraction": {
+        "n": 1,
+        "median": 0.5025,
+        "q1": 0.5025,
+        "q3": 0.5025,
+        "min": 0.5025,
+        "max": 0.5025
+      },
+      "untrained_speed": {
+        "n": 20,
+        "median": 1.552785020465733,
+        "q1": 1.3168696714758028,
+        "q3": 1.9992590091628712,
+        "min": 0.7378267979945567,
+        "max": 3.35958437591658
+      },
+      "untrained_classes": {
+        "fixed point": 2,
+        "periodic": 5,
+        "quasi-periodic": 12,
+        "irregular": 0,
+        "unclear": 1
+      },
+      "rest_time_constant": {
+        "n": 2,
+        "median": 3.6397842903563333,
+        "q1": 3.612044934975981,
+        "q3": 3.6675236457366855,
+        "min": 3.5843055795956293,
+        "max": 3.6952630011170373
+      },
+      "rest_max_abs_eig": {
+        "n": 2,
+        "median": 0.7597266141195024,
+        "q1": 0.7581355020020746,
+        "q3": 0.7613177262369302,
+        "min": 0.7565443898846468,
+        "max": 0.762908838354358
+      },
+      "trained_over_untrained": {
+        "n": 20,
+        "median": 2.0529048356287074,
+        "q1": 1.7398184550865472,
+        "q3": 2.851970983117962,
+        "min": 0.7175173284897974,
+        "max": 4.392597041966179
+      },
+      "saddles": {
+        "n": 28,
+        "n_leading_real": 2,
+        "n_leading_complex": 26,
+        "n_one_unstable_direction": 0,
+        "n_unstable": {
+          "n": 28,
+          "median": 6.5,
+          "q1": 4.75,
+          "q3": 10.0,
+          "min": 2,
+          "max": 13
+        },
+        "rotation_period": {
+          "n": 26,
+          "median": 10.204676492502408,
+          "q1": 6.699155962634157,
+          "q3": 23.155128037384234,
+          "min": 3.300906452363631,
+          "max": 31.526557098449288
+        }
+      },
+      "basins": {
+        "0.1": {
+          "returned": 1.0,
+          "other_memory": 0.0,
+          "elsewhere": 0.0
+        },
+        "0.25": {
+          "returned": 1.0,
+          "other_memory": 0.0,
+          "elsewhere": 0.0
+        },
+        "0.5": {
+          "returned": 1.0,
+          "other_memory": 0.0,
+          "elsewhere": 0.0
+        },
+        "0.75": {
+          "returned": 0.9924999999999999,
+          "other_memory": 0.0075,
+          "elsewhere": 0.0
+        },
+        "1.0": {
+          "returned": 0.96,
+          "other_memory": 0.04,
+          "elsewhere": 0.0
+        },
+        "1.5": {
+          "returned": 0.895,
+          "other_memory": 0.105,
+          "elsewhere": 0.0
+        },
+        "2.0": {
+          "returned": 0.8425,
+          "other_memory": 0.1575,
+          "elsewhere": 0.0
+        }
+      },
+      "emergence": {
+        "n_networks": 5,
+        "n_reaching_two_stable": 2,
+        "first_update_two_stable": {
+          "n": 2,
+          "median": 0.0,
+          "q1": 0.0,
+          "q3": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "n_events_supported": 4,
+        "n_events_not_supported": 0
+      }
+    },
+    "fixed12": {
+      "n_trained": 20,
+      "n_learned": 20,
+      "classes": {
+        "fixed point": 3,
+        "periodic": 0,
+        "quasi-periodic": 17,
+        "irregular": 0,
+        "unclear": 0
+      },
+      "n_two_stable_memories": 3,
+      "n_with_slow_points": 4,
+      "n_with_saddle": 20,
+      "n_with_stable": 3,
+      "primary_speed": {
+        "n": 20,
+        "median": 3.377481518055809,
+        "q1": 3.2551128315204583,
+        "q3": 3.6479058802925612,
+        "min": 2.7798186393734774,
+        "max": 4.333434129867965
+      },
+      "relative_speed": {
+        "n": 20,
+        "median": 0.7201176561471079,
+        "q1": 0.6819187337094383,
+        "q3": 0.7708327193356641,
+        "min": 0.5316025277277812,
+        "max": 0.9556120055067941
+      },
+      "unseen_accuracy": {
+        "n": 20,
+        "median": 0.5298125002416783,
+        "q1": 0.4717500005441252,
+        "q3": 0.9944687519222497,
+        "min": 0.37237500050105155,
+        "max": 1.0
+      },
+      "criterion_update": {
+        "n": 20,
+        "median": 25.0,
+        "q1": 25.0,
+        "q3": 25.0,
+        "min": 25,
+        "max": 25
+      },
+      "total_updates": {
+        "n": 20,
+        "median": 525.0,
+        "q1": 525.0,
+        "q3": 525.0,
+        "min": 525,
+        "max": 525
+      },
+      "final_accuracy": {
+        "n": 20,
+        "median": 1.0,
+        "q1": 1.0,
+        "q3": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "lyapunov": {
+        "n": 20,
+        "median": -2.4031775677008873e-06,
+        "q1": -3.158379663905174e-05,
+        "q3": 2.3021284495680996e-05,
+        "min": -0.11505608378529,
+        "max": 0.00010217381372626803
+      },
+      "participation_ratio": {
+        "n": 20,
+        "median": 4.534314669418138,
+        "q1": 4.1070913032246,
+        "q3": 5.037319362781293,
+        "min": 3.190284353258004,
+        "max": 8.458127930227723
+      },
+      "participation_ratio_within_cue": {
+        "n": 20,
+        "median": 4.503677947405514,
+        "q1": 4.044929453008643,
+        "q3": 5.6565311369775735,
+        "min": 3.4244043880967534,
+        "max": 7.557327694454402
+      },
+      "n_fixed": {
+        "n": 20,
+        "median": 1.0,
+        "q1": 1.0,
+        "q3": 3.0,
+        "min": 1,
+        "max": 3
+      },
+      "flip_fraction": {
+        "n": 3,
+        "median": 0.5025,
+        "q1": 0.5025,
+        "q3": 0.5025,
+        "min": 0.5025,
+        "max": 0.5025
+      },
+      "untrained_speed": {
+        "n": 20,
+        "median": 1.46978301542819,
+        "q1": 1.2490580304677523,
+        "q3": 1.9334060106216504,
+        "min": 1.106105314952442,
+        "max": 2.6880263736840218
+      },
+      "untrained_classes": {
+        "fixed point": 5,
+        "periodic": 2,
+        "quasi-periodic": 12,
+        "irregular": 0,
+        "unclear": 1
+      },
+      "rest_time_constant": {
+        "n": 6,
+        "median": 27.17180984878657,
+        "q1": 12.70326256993934,
+        "q3": 44.116009221135194,
+        "min": 7.677876655388661,
+        "max": 88.57363446854617
+      },
+      "rest_max_abs_eig": {
+        "n": 6,
+        "median": 0.963585136931846,
+        "q1": 0.908579302814955,
+        "q3": 0.9765308308744076,
+        "min": 0.8778809007296832,
+        "max": 0.9887734519463647
+      },
+      "trained_over_untrained": {
+        "n": 20,
+        "median": 2.2574994855952086,
+        "q1": 1.894736229062059,
+        "q3": 2.7345622100973705,
+        "min": 1.3276755163864327,
+        "max": 3.687694160586414
+      },
+      "saddles": {
+        "n": 32,
+        "n_leading_real": 6,
+        "n_leading_complex": 26,
+        "n_one_unstable_direction": 0,
+        "n_unstable": {
+          "n": 32,
+          "median": 6.0,
+          "q1": 4.0,
+          "q3": 8.5,
+          "min": 2,
+          "max": 13
+        },
+        "rotation_period": {
+          "n": 26,
+          "median": 10.041234884804894,
+          "q1": 7.067254445981592,
+          "q3": 16.23274871728663,
+          "min": 4.243234992344795,
+          "max": 39.638506364574845
+        }
+      },
+      "basins": {
+        "0.1": {
+          "returned": 1.0,
+          "other_memory": 0.0,
+          "elsewhere": 0.0
+        },
+        "0.25": {
+          "returned": 1.0,
+          "other_memory": 0.0,
+          "elsewhere": 0.0
+        },
+        "0.5": {
+          "returned": 1.0,
+          "other_memory": 0.0,
+          "elsewhere": 0.0
+        },
+        "0.75": {
+          "returned": 1.0,
+          "other_memory": 0.0,
+          "elsewhere": 0.0
+        },
+        "1.0": {
+          "returned": 0.9933333333333333,
+          "other_memory": 0.006666666666666667,
+          "elsewhere": 0.0
+        },
+        "1.5": {
+          "returned": 0.9591666666666666,
+          "other_memory": 0.04083333333333334,
+          "elsewhere": 0.0
+        },
+        "2.0": {
+          "returned": 0.895,
+          "other_memory": 0.10333333333333333,
+          "elsewhere": 0.0016666666666666668
+        }
+      },
+      "emergence": {
+        "n_networks": 5,
+        "n_reaching_two_stable": 0,
+        "first_update_two_stable": {
+          "n": 0,
+          "median": null,
+          "q1": null,
+          "q3": null,
+          "min": null,
+          "max": null
+        },
+        "n_events_supported": 13,
+        "n_events_not_supported": 0
+      }
+    }
+  },
+  "primary_test": {
+    "fixed20": {
+      "n_fixed": 20,
+      "n_random": 20,
+      "U": 400.0,
+      "p": 1.4508889103849684e-11,
+      "delta": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "p_holm": 2.901777820769937e-11
+    },
+    "fixed12": {
+      "n_fixed": 20,
+      "n_random": 20,
+      "U": 400.0,
+      "p": 1.4508889103849684e-11,
+      "delta": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "p_holm": 2.901777820769937e-11
+    }
+  },
+  "primary_test_all_networks": {
+    "fixed20": {
+      "n_fixed": 20,
+      "n_random": 20,
+      "U": 400.0,
+      "p": 1.4508889103849684e-11,
+      "delta": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "p_holm": 2.901777820769937e-11
+    },
+    "fixed12": {
+      "n_fixed": 20,
+      "n_random": 20,
+      "U": 400.0,
+      "p": 1.4508889103849684e-11,
+      "delta": 1.0,
+      "ci_low": 1.0,
+      "ci_high": 1.0,
+      "p_holm": 2.901777820769937e-11
+    }
+  },
+  "secondary_accuracy": {
+    "fixed20": {
+      "n_fixed": 20,
+      "n_random": 20,
+      "U": 10.0,
+      "p": 2.991981957389033e-08,
+      "delta": -0.95,
+      "ci_low": -1.0,
+      "ci_high": -0.85,
+      "p_holm": 5.983963914778066e-08
+    },
+    "fixed12": {
+      "n_fixed": 20,
+      "n_random": 20,
+      "U": 50.0,
+      "p": 3.307647773567027e-06,
+      "delta": -0.75,
+      "ci_low": -0.95,
+      "ci_high": -0.55,
+      "p_holm": 3.307647773567027e-06
+    }
+  },
+  "accuracy_by_class": {
+    "fixed12 / quasi-periodic": {
+      "n": 17,
+      "median": 0.5287500004749746,
+      "q1": 0.4702499996172264,
+      "q3": 0.6153750001918524,
+      "min": 0.37237500050105155,
+      "max": 1.0
+    },
+    "fixed12 / two stable states": {
+      "n": 3,
+      "median": 1.0,
+      "q1": 0.9815000003669411,
+      "q3": 1.0,
+      "min": 0.9630000007338821,
+      "max": 1.0
+    },
+    "fixed20 / quasi-periodic": {
+      "n": 17,
+      "median": 0.4972500005038455,
+      "q1": 0.4722499993164092,
+      "q3": 0.5686249992111698,
+      "min": 0.3900000005494803,
+      "max": 0.9917500004172325
+    },
+    "fixed20 / two stable states": {
+      "n": 1,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "fixed20 / unclear": {
+      "n": 2,
+      "median": 0.6847500012256205,
+      "q1": 0.6003125011455268,
+      "q3": 0.7691875013057142,
+      "min": 0.515875001065433,
+      "max": 0.853625001385808
+    },
+    "random / two stable states": {
+      "n": 20,
+      "median": 1.0,
+      "q1": 1.0,
+      "q3": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  },
+  "fixed_groups_ending_stable": {
+    "n": 4,
+    "primary_speed": {
+      "n": 4,
+      "median": 4.062608365609962,
+      "q1": 3.6708734365832902,
+      "q3": 4.8353650239955135,
+      "min": 3.308145942277283,
+      "max": 6.341157706378159
+    }
+  },
+  "exploratory_two_orbits": {
+    "n_quasi": 34,
+    "n_good": 6,
+    "good_gap": {
+      "n": 6,
+      "median": 6.814616465987681,
+      "q1": 6.403009452079597,
+      "q3": 7.690881594838518,
+      "min": 5.330893848446253,
+      "max": 8.17217834127006
+    },
+    "n_other": 28,
+    "other_gap": {
+      "n": 28,
+      "median": 0.013906472694957326,
+      "q1": 0.003884385769711304,
+      "q3": 0.06707221371546515,
+      "min": 0.0002888619132608524,
+      "max": 3.795467625923542
+    },
+    "n_other_shared": 27,
+    "other_accuracy": {
+      "n": 28,
+      "median": 0.4756250004167668,
+      "q1": 0.46759375075344,
+      "q3": 0.5297187500691507,
+      "min": 0.37237500050105155,
+      "max": 0.6153750001918524
+    }
+  },
+  "fixed_groups_decisive_share": 0.810625,
+  "saddles_with_eigenvalue_near_one": 0.05813953488372093,
+  "n_networks": 60,
+  "n_failed": 0,
+  "robustness": {
+    "n_networks": 126,
+    "n_failed": 10,
+    "n_lost": 3,
+    "n_cells": 7,
+    "n_cells_hold": 4,
+    "n_random_stable": 42,
+    "n_random": 42,
+    "max_speed_random": 0.06365846166247889
+  }
+}

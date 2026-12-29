@@ -1,0 +1,8 @@
+{
+  "python": "3.10.12",
+  "torch": "2.5.1",
+  "numpy": "1.26.4",
+  "machine": "aarch64",
+  "system": "Linux",
+  "minutes": 5.4
+}

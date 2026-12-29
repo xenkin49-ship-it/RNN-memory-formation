@@ -1,0 +1,10 @@
+# Quick mode: checks that the pipeline runs. Its numbers mean nothing scientifically.
+seeds: {first: 900, count: 2}
+training: {max_updates: 500, extra_updates: 50}
+fixed_points: {n_visited_starts: 40, n_random_starts: 40, max_iter: 150}
+long_run: {lyapunov_steps: 1000}
+basins: {n_directions: 30}
+secondary: {trials_per_delay: 40}
+statistics: {bootstrap_samples: 500}
+emergence: {n_networks: 1, n_visited_starts: 16, n_random_starts: 16}
+robustness: {learning_rates: [1.0e-3], g_values: [1.0], seeds: {first: 950, count: 2}}
